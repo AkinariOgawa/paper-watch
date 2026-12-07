@@ -1,0 +1,184 @@
+# paper-watch 設定ファイル
+# ここを書き換えるだけで、監視対象・キーワード・推薦の傾向を変えられます。
+
+[general]
+# Crossref に名乗る連絡先(「polite pool」に入り、レート制限が緩くなります)
+mailto = "ogawa.akinari.r5@dc.tohoku.ac.jp"
+lookback_days = 7          # 何日前までの登録分を新着として調べるか
+notify_threshold = 3       # 関連度スコアがこの値以上なら通知
+max_notifications = 8      # 1回の実行で個別に通知する上限(超過分は1通にまとめる)
+recommend_count = 3        # 毎朝の推薦本数
+recommend_min_citations = 30
+recommend_from_year = 1995
+
+# ---------------------------------------------------------------- ジャーナル
+# all = true  : 専門誌なので新着は全部通知
+# all = false : キーワードに合致したものだけ通知
+[[journal]]
+name = "Journal of Guidance, Control, and Dynamics"
+issn = "0731-5090"
+all = false
+
+[[journal]]
+name = "Journal of Spacecraft and Rockets"
+issn = "0022-4650"
+all = false
+
+[[journal]]
+name = "Acta Astronautica"
+issn = "0094-5765"
+all = false
+
+[[journal]]
+name = "Celestial Mechanics and Dynamical Astronomy"
+issn = "0923-2958"
+all = true
+
+[[journal]]
+name = "Astrodynamics"
+issn = "2522-008X"
+all = true
+
+[[journal]]
+name = "The Journal of the Astronautical Sciences"
+issn = "0021-9142"
+all = true
+
+[[journal]]
+name = "Advances in Space Research"
+issn = "0273-1177"
+all = false
+
+[[journal]]
+name = "Aerospace Science and Technology"
+issn = "1270-9638"
+all = false
+
+[[journal]]
+name = "IEEE Transactions on Aerospace and Electronic Systems"
+issn = "0018-9251"
+all = false
+
+# ---------------------------------------------------------------- 学会論文
+# AIAA の会議論文 (SciTech, ASCEND など。DOI が 10.2514/6. で始まる) を Crossref で検索。
+# AAS と IAC の論文は DOI が付かず API で取れないため、arXiv 経由での捕捉になります。
+[conference]
+enabled = true
+doi_prefix = "10.2514"
+queries = [
+  "astrodynamics trajectory design three-body",
+  "low-thrust trajectory optimization gravity assist",
+  "on-orbit servicing rendezvous proximity operations",
+  "active debris removal capture space robot",
+]
+
+# ---------------------------------------------------------------- arXiv
+[arxiv]
+enabled = true
+categories = ["astro-ph.EP", "astro-ph.IM", "math.OC", "math.DS", "cs.RO", "eess.SY", "physics.space-ph"]
+max_results = 150
+
+# ---------------------------------------------------------------- キーワード
+# strong はタイトルに含まれれば3点、要旨のみなら1点。support は加点(最大2点)。
+# context の語が1つも無い論文は対象外にします(他分野の論文の混入防止)。
+[context]
+terms = [
+  "spacecraft", "satellite", "orbit", "astrodynamic", "debris", "space robot",
+  "space manipulator", "cislunar", "three-body", "three body", "asteroid", "lunar",
+  "tether", "rendezvous", "space elevator", "interplanetary", "on-orbit", "in-orbit",
+]
+
+[keywords.astrodynamics]
+label = "Astrodynamics"
+strong = [
+  "astrodynamic", "three-body", "three body", "cr3bp", "crtbp", "cislunar",
+  "halo orbit", "lyapunov orbit", "distant retrograde", "near-rectilinear", "nrho",
+  "libration point", "lagrange point", "invariant manifold", "low-energy transfer",
+  "ballistic capture", "weak stability boundary", "gravity assist", "gravity-assist",
+  "flyby", "fly-by", "tisserand", "moon tour", "tour design", "endgame",
+  "resonant orbit", "resonance hopping", "low-thrust", "low thrust",
+  "trajectory optimization", "trajectory design", "orbit transfer", "orbital transfer",
+  "lambert", "station-keeping", "stationkeeping", "orbit determination",
+  "asteroid tour", "multiple asteroid", "multi-asteroid", "europa clipper",
+  "periodic orbit", "quasi-periodic", "poincar",
+]
+support = ["orbit", "orbital", "trajectory", "spacecraft", "mission design", "perturbation", "transfer"]
+
+[keywords.oos]
+label = "OOS"
+strong = [
+  "on-orbit servic", "in-orbit servic", "on orbit servic", "in-space servic",
+  "orbital servic", "servicing", "isam", "active debris removal", "debris removal",
+  "debris capture", "rendezvous", "proximity operation", "docking", "berthing",
+  "refuel", "life extension", "non-cooperative", "noncooperative", "uncooperative",
+  "tumbling target", "space robot", "space manipulator", "free-floating", "free-flying",
+  "capture mechanism", "detumbl", "in-space assembly", "on-orbit assembly",
+  "electrostatic", "contact dynamics",
+]
+support = ["satellite", "spacecraft", "manipulator", "capture", "relative motion", "debris", "chaser"]
+
+[keywords.mine]
+label = "My research"
+strong = [
+  "reduced-order model", "reduced order model", "koopman", "dynamic mode decomposition",
+  "sindy", "sparse identification", "data-driven", "physics-informed neural",
+  "interpretable", "space elevator", "tether", "collision risk", "debris risk",
+]
+support = ["machine learning", "neural network", "surrogate", "manifold"]
+
+# ---------------------------------------------------------------- 毎朝の高引用論文推薦
+# weight が大きいテーマほど選ばれやすくなります。must はタイトルか要旨にどれか1語が必須。
+# 自分の研究に寄せた初期値です。
+[[recommend]]
+topic = "CR3BP・周期軌道・不変多様体"
+must = ["three-body", "three body", "libration", "halo", "manifold"]
+query = "circular restricted three-body problem periodic orbits invariant manifolds"
+group = "astrodynamics"
+weight = 3
+
+[[recommend]]
+topic = "ツアー設計・フライバイ・Tisserand"
+must = ["flyby", "fly-by", "gravity assist", "gravity-assist", "tisserand", "tour", "swing-by", "swingby"]
+query = "gravity assist tour design flyby Tisserand endgame multiple moons"
+group = "astrodynamics"
+weight = 3
+
+[[recommend]]
+topic = "低エネルギー遷移・低推力最適化"
+query = "low-energy transfer low-thrust trajectory optimization"
+group = "astrodynamics"
+weight = 2
+
+[[recommend]]
+topic = "小惑星マルチターゲット探査"
+must = ["asteroid"]
+query = "multiple asteroid rendezvous tour sequence optimization main belt"
+group = "astrodynamics"
+weight = 2
+
+[[recommend]]
+topic = "軌道上サービス・近傍運用"
+query = "on-orbit servicing rendezvous proximity operations non-cooperative target"
+group = "oos"
+weight = 3
+
+[[recommend]]
+topic = "デブリ除去・宇宙ロボット捕獲"
+must = ["debris", "robot", "manipulator", "capture"]
+query = "active debris removal space robot capture tumbling target"
+group = "oos"
+weight = 2
+
+[[recommend]]
+topic = "データ駆動・低次元モデル"
+must = ["data-driven", "koopman", "reduced-order", "reduced order", "learning", "neural"]
+query = "data-driven reduced-order model Koopman astrodynamics spacecraft dynamics"
+group = "mine"
+weight = 2
+
+[[recommend]]
+topic = "テザー・宇宙エレベーター"
+must = ["tether", "elevator"]
+query = "space tether dynamics space elevator tethered satellite"
+group = "mine"
+weight = 1
