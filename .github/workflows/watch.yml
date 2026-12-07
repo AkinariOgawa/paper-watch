@@ -1,0 +1,53 @@
+name: paper-watch
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # 新着チェック: 3時間おき
+    - cron: "40 22 * * *"    # 高引用論文の推薦: 毎朝 7:40 JST (= 22:40 UTC)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "new = 新着チェック / recommend = 推薦"
+        type: choice
+        options: [new, recommend]
+        default: new
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-watch
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Decide mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "40 22 * * *" ]; then
+            echo "mode=recommend" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=new" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Run watcher
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python watcher.py ${{ steps.mode.outputs.mode }}
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "paper-watch"
+          git config user.email "actions@users.noreply.github.com"
+          git add state 2>/dev/null || true
+          git add feed.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "update state"
+          git pull --rebase --autostash
+          git push
