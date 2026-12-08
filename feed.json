@@ -1,0 +1,33 @@
+{
+ "new": [],
+ "recommend": [
+  {
+   "title": "Shape-Based Approach to Low-Thrust Rendezvous Trajectory Design",
+   "authors": "Wall et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.36848",
+   "citations": 182,
+   "labels": [],
+   "at": "2026-12-08T07:52+00:00"
+  },
+  {
+   "title": "Fast Homotopy Method for Asteroid Landing Trajectory Optimization Using Approximate Initial Costates",
+   "authors": "Yang et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g003414",
+   "citations": 80,
+   "labels": [],
+   "at": "2026-12-08T07:52+00:00"
+  },
+  {
+   "title": "Deployment dynamics of tethered-net for space debris removal",
+   "authors": "Shan et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2017.01.001",
+   "citations": 178,
+   "labels": [],
+   "at": "2026-12-08T07:52+00:00"
+  }
+ ],
+ "updated": "2026-12-08T07:52+00:00"
+}
