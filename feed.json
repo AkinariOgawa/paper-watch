@@ -1,5 +1,50 @@
 {
- "new": [],
+ "new": [
+  {
+   "title": "Reachable Set Boundary Tracing in the Low-Thrust Three-Body Problem via Costate Continuation",
+   "authors": "Funke et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g010275",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-08T18:14+00:00"
+  },
+  {
+   "title": "Learning Linear Time-Varying Koopman Models for Constrained Nonlinear Optimal Control",
+   "authors": "Xu et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g009973",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2026-12-08T18:14+00:00"
+  },
+  {
+   "title": "Enhanced dynamical modeling of low-energy science orbits in the Saturnian multi-moon system",
+   "authors": "Pozzi et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.11278",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-08T18:14+00:00"
+  },
+  {
+   "title": "Anderson-Weber is not asymptotically optimal for symmetric rendezvous on complete graphs",
+   "authors": "Du",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.11388",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-08T18:14+00:00"
+  }
+ ],
  "recommend": [
   {
    "title": "Shape-Based Approach to Low-Thrust Rendezvous Trajectory Design",
@@ -29,5 +74,5 @@
    "at": "2026-12-08T07:52+00:00"
   }
  ],
- "updated": "2026-12-08T07:52+00:00"
+ "updated": "2026-12-08T18:14+00:00"
 }
