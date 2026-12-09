@@ -205,20 +205,37 @@ def author_line(p: dict) -> str:
 
 
 def send(topic: str | None, title: str, message: str, click: str | None = None,
-         tags: list[str] | None = None, priority: int = 3, dry: bool = False) -> None:
+         tags: list[str] | None = None, priority: int = 3, dry: bool = False) -> bool:
+    """ntfy に送信する。成功なら True。失敗しても例外は投げず False を返す
+    (呼び出し側はその論文を未読のままにして、次回の実行で送り直す)。"""
     if dry or not topic:
         print(f"--- [{title}]\n{message}\n    {click or ''}")
-        return
+        return True
     body = {"topic": topic, "title": title[:200], "message": message[:3500], "tags": tags or [], "priority": priority}
     if click:
         body["click"] = click
         body["actions"] = [{"action": "view", "label": "論文を開く", "url": click}]
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh")
-    req = urllib.request.Request(server, data=json.dumps(body).encode("utf-8"),
-                                 headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        r.read()
-    time.sleep(0.5)
+    headers = {"Content-Type": "application/json", "User-Agent": "paper-watch/1.0"}
+    if os.environ.get("NTFY_TOKEN"):  # 任意: ntfy アカウントのアクセストークン
+        headers["Authorization"] = "Bearer " + os.environ["NTFY_TOKEN"]
+    data = json.dumps(body).encode("utf-8")
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(server, data=data, headers=headers)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                r.read()
+            time.sleep(0.5)
+            return True
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode("utf-8", "replace")[:300]
+            print(f"NTFY ERROR HTTP {e.code} (attempt {attempt + 1}): {detail}", file=sys.stderr)
+            if e.code in (400, 401, 403, 404, 413):
+                break  # 再送しても直らない種類のエラー
+        except Exception as e:
+            print(f"NTFY ERROR (attempt {attempt + 1}): {e!r}", file=sys.stderr)
+        time.sleep(10 * (attempt + 1))
+    return False
 
 
 def update_feed(kind: str, papers: list[dict]) -> None:
@@ -275,6 +292,7 @@ def run_new(cfg: dict, state: dict, topic: str | None, dry: bool) -> None:
     for e in errors:
         print("ERROR", e, file=sys.stderr)
 
+    unsent: set[str] = set()
     if not state.get("initialized"):
         # 初回は既存分を既読にするだけ(大量通知を防ぐ)
         send(topic, "paper-watch 設定完了",
@@ -283,22 +301,31 @@ def run_new(cfg: dict, state: dict, topic: str | None, dry: bool) -> None:
         state["initialized"] = True
     else:
         top, rest = hits[: g["max_notifications"]], hits[g["max_notifications"]:]
+        sent = []
         for p in top:
             label = "/".join(p["labels"]) or "新着"
-            send(topic, f"[{label}] {p['source']}", f"{p['title']}\n{author_line(p)}",
-                 click=p["url"], tags=["satellite"], priority=4 if p["score"] >= 9 else 3, dry=dry)
+            ok = send(topic, f"[{label}] {p['source']}", f"{p['title']}\n{author_line(p)}",
+                      click=p["url"], tags=["satellite"], priority=4 if p["score"] >= 9 else 3, dry=dry)
+            (sent.append(p) if ok else unsent.add(p["id"]))
         if rest:
             lines = [f"・{p['title']} ({p['source']})\n  {p['url']}" for p in rest[:20]]
-            send(topic, f"ほかに新着 {len(rest)} 件", "\n".join(lines), tags=["books"], priority=2, dry=dry)
-        if hits and not dry:
-            update_feed("new", hits)
+            if send(topic, f"ほかに新着 {len(rest)} 件", "\n".join(lines), tags=["books"], priority=2, dry=dry):
+                sent += rest
+            else:
+                unsent.update(p["id"] for p in rest)
+        if sent and not dry:
+            update_feed("new", sent)
 
     if errors and len(errors) >= 3:
         send(topic, "paper-watch: 取得エラー", "\n".join(errors)[:1000], tags=["warning"], priority=2, dry=dry)
     for p in fresh:
-        state["seen"][p["id"]] = today
+        if p["id"] not in unsent:  # 送れなかった論文は未読のまま残し、次回に送り直す
+            state["seen"][p["id"]] = today
+    if unsent:
+        print(f"unsent={len(unsent)} (次回の実行で再送)", file=sys.stderr)
+        state["_failed"] = True
     if errors and not candidates:
-        sys.exit(1)
+        state["_failed"] = True
 
 
 # ------------------------------------------------------------------ recommend
@@ -353,15 +380,18 @@ def run_recommend(cfg: dict, state: dict, topic: str | None, dry: bool) -> None:
         time.sleep(1)
 
     print(f"recommendations={len(picks)}")
+    sent = []
     for i, p in enumerate(picks, 1):
-        send(topic, f"今日の高引用論文 {i}/{len(picks)}: {p['topic']}",
-             f"{p['title']}\n{author_line(p)} ({p['year']}) {p['source']}\n被引用 {p['citations']} 回",
-             click=p["url"], tags=["star"], priority=3, dry=dry)
-        state.setdefault("recommended", []).append(p["id"])
-    if picks and not dry:
-        update_feed("recommend", picks)
-    if not picks:
-        sys.exit(1)
+        ok = send(topic, f"今日の高引用論文 {i}/{len(picks)}: {p['topic']}",
+                  f"{p['title']}\n{author_line(p)} ({p['year']}) {p['source']}\n被引用 {p['citations']} 回",
+                  click=p["url"], tags=["star"], priority=3, dry=dry)
+        if ok:
+            sent.append(p)
+            state.setdefault("recommended", []).append(p["id"])
+    if sent and not dry:
+        update_feed("recommend", sent)
+    if not sent:
+        state["_failed"] = True
 
 
 def main() -> None:
@@ -376,8 +406,11 @@ def main() -> None:
     if args.dry_run and args.mode == "new":
         state["initialized"] = True
     (run_new if args.mode == "new" else run_recommend)(cfg, state, topic, args.dry_run)
+    failed = state.pop("_failed", False)
     if not args.dry_run:
-        save_state(state)
+        save_state(state)  # 途中で失敗しても、済んだ分の状態は必ず保存する
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
