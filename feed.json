@@ -1,6 +1,17 @@
 {
  "new": [
   {
+   "title": "Contact Dynamics on Lipschitz Hypersurfaces",
+   "authors": "Matijević",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12231",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-09T03:44+00:00"
+  },
+  {
    "title": "Reachable Set Boundary Tracing in the Low-Thrust Three-Body Problem via Costate Continuation",
    "authors": "Funke et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
@@ -74,5 +85,5 @@
    "at": "2026-12-08T07:52+00:00"
   }
  ],
- "updated": "2026-12-08T18:14+00:00"
+ "updated": "2026-12-09T03:44+00:00"
 }
