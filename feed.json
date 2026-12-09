@@ -1,6 +1,26 @@
 {
  "new": [
   {
+   "title": "Event-Based Optimal Planning and Scheduling for Satellite Maintenance Under Stochastic Service Demand",
+   "authors": "Patnala et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13294",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-09T07:29+00:00"
+  },
+  {
+   "title": "Perturbed Low-Thrust Transfers with Gauged Orbital Elements",
+   "authors": "Gurfil",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.12976",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-09T07:29+00:00"
+  },
+  {
    "title": "Contact Dynamics on Lipschitz Hypersurfaces",
    "authors": "Matijević",
    "source": "arXiv",
@@ -85,5 +105,5 @@
    "at": "2026-12-09T07:18+00:00"
   }
  ],
- "updated": "2026-12-09T07:18+00:00"
+ "updated": "2026-12-09T07:29+00:00"
 }
