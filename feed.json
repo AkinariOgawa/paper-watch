@@ -78,32 +78,32 @@
  ],
  "recommend": [
   {
-   "title": "Periodic Orbits Above the Ecliptic in the Solar-Sail Restricted Three-Body Problem",
-   "authors": "Waters et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.26232",
-   "citations": 89,
+   "title": "Assessment of dynamical models for transitioning from the Circular Restricted Three-Body Problem to an ephemeris model with applications",
+   "authors": "Park et al.",
+   "source": "Celestial Mechanics and Dynamical Astronomy",
+   "url": "https://doi.org/10.1007/s10569-023-10178-9",
+   "citations": 32,
    "labels": [],
-   "at": "2026-12-09T07:18+00:00"
+   "at": "2026-12-09T23:32+00:00"
   },
   {
-   "title": "Solar-Sail Trajectory Design for a Multiple Near-Earth-Asteroid Rendezvous Mission",
-   "authors": "Peloni et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g000470",
-   "citations": 84,
+   "title": "Solar sail trajectory optimization of multi-asteroid rendezvous mission",
+   "authors": "Song et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2018.12.016",
+   "citations": 39,
    "labels": [],
-   "at": "2026-12-09T07:18+00:00"
+   "at": "2026-12-09T23:32+00:00"
   },
   {
-   "title": "Spacecraft Proximity Maneuvering and Rendezvous With Collision Avoidance Based on Reinforcement Learning",
-   "authors": "Qu et al.",
-   "source": "IEEE Transactions on Aerospace and Electronic Systems",
-   "url": "https://doi.org/10.1109/taes.2022.3180271",
-   "citations": 76,
+   "title": "History of Space Shuttle Rendezvous and Proximity Operations",
+   "authors": "Goodman",
+   "source": "Journal of Spacecraft and Rockets",
+   "url": "https://doi.org/10.2514/1.19653",
+   "citations": 152,
    "labels": [],
-   "at": "2026-12-09T07:18+00:00"
+   "at": "2026-12-09T23:32+00:00"
   }
  ],
- "updated": "2026-12-09T07:29+00:00"
+ "updated": "2026-12-09T23:32+00:00"
 }
