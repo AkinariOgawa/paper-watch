@@ -58,32 +58,32 @@
  ],
  "recommend": [
   {
-   "title": "Shape-Based Approach to Low-Thrust Rendezvous Trajectory Design",
-   "authors": "Wall et al.",
+   "title": "Periodic Orbits Above the Ecliptic in the Solar-Sail Restricted Three-Body Problem",
+   "authors": "Waters et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.36848",
-   "citations": 182,
+   "url": "https://doi.org/10.2514/1.26232",
+   "citations": 89,
    "labels": [],
-   "at": "2026-12-08T07:52+00:00"
+   "at": "2026-12-09T07:18+00:00"
   },
   {
-   "title": "Fast Homotopy Method for Asteroid Landing Trajectory Optimization Using Approximate Initial Costates",
-   "authors": "Yang et al.",
+   "title": "Solar-Sail Trajectory Design for a Multiple Near-Earth-Asteroid Rendezvous Mission",
+   "authors": "Peloni et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g003414",
-   "citations": 80,
+   "url": "https://doi.org/10.2514/1.g000470",
+   "citations": 84,
    "labels": [],
-   "at": "2026-12-08T07:52+00:00"
+   "at": "2026-12-09T07:18+00:00"
   },
   {
-   "title": "Deployment dynamics of tethered-net for space debris removal",
-   "authors": "Shan et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2017.01.001",
-   "citations": 178,
+   "title": "Spacecraft Proximity Maneuvering and Rendezvous With Collision Avoidance Based on Reinforcement Learning",
+   "authors": "Qu et al.",
+   "source": "IEEE Transactions on Aerospace and Electronic Systems",
+   "url": "https://doi.org/10.1109/taes.2022.3180271",
+   "citations": 76,
    "labels": [],
-   "at": "2026-12-08T07:52+00:00"
+   "at": "2026-12-09T07:18+00:00"
   }
  ],
- "updated": "2026-12-09T03:44+00:00"
+ "updated": "2026-12-09T07:18+00:00"
 }
