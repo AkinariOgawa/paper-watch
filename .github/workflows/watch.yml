@@ -2,8 +2,7 @@ name: paper-watch
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # 新着チェック: 3時間おき
-    - cron: "40 22 * * *"    # 高引用論文の推薦: 毎朝 7:40 JST (= 22:40 UTC)
+    - cron: "23 * * * *"   # 毎時23分に起動(GitHub側の遅延・取りこぼしに備えて回数を多めに)
   workflow_dispatch:
     inputs:
       mode:
@@ -27,20 +26,45 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Decide mode
-        id: mode
+      - name: Decide what to run
+        id: plan
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "40 22 * * *" ]; then
-            echo "mode=recommend" >> "$GITHUB_OUTPUT"
-          else
-            echo "mode=new" >> "$GITHUB_OUTPUT"
+            if [ "${{ inputs.mode }}" = "recommend" ]; then
+              echo "new=false" >> "$GITHUB_OUTPUT"; echo "recommend=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "new=true" >> "$GITHUB_OUTPUT"; echo "recommend=false" >> "$GITHUB_OUTPUT"
+            fi
+            exit 0
           fi
-      - name: Run watcher
+          echo "new=true" >> "$GITHUB_OUTPUT"
+          # 推薦は「日本時間7時以降で、今日まだ送っていなければ送る」方式。
+          # 起動が何時間遅れても、その日最初に動いた回で必ず1回だけ届く。
+          python - >> "$GITHUB_OUTPUT" <<'PY'
+          import datetime, json, pathlib
+          jst = datetime.timezone(datetime.timedelta(hours=9))
+          now = datetime.datetime.now(jst)
+          last = ""
+          p = pathlib.Path("feed.json")
+          if p.exists():
+              rec = json.loads(p.read_text(encoding="utf-8")).get("recommend", [])
+              if rec:
+                  last = datetime.datetime.fromisoformat(rec[0]["at"]).astimezone(jst).date().isoformat()
+          due = now.hour >= 7 and last != now.date().isoformat()
+          print("recommend=" + ("true" if due else "false"))
+          PY
+      - name: Check new papers
+        if: steps.plan.outputs.new == 'true'
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python watcher.py ${{ steps.mode.outputs.mode }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+        run: python watcher.py new
+      - name: Daily recommendation
+        if: ${{ !cancelled() && steps.plan.outputs.recommend == 'true' }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+        run: python watcher.py recommend
       - name: Save state
         if: always()
         run: |
