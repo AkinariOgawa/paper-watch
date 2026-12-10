@@ -1,6 +1,17 @@
 {
  "new": [
   {
+   "title": "CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation",
+   "authors": "Wang et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.14830",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-10T14:37+00:00"
+  },
+  {
    "title": "Event-Based Optimal Planning and Scheduling for Satellite Maintenance Under Stochastic Service Demand",
    "authors": "Patnala et al.",
    "source": "arXiv",
@@ -105,5 +116,5 @@
    "at": "2026-12-09T23:32+00:00"
   }
  ],
- "updated": "2026-12-09T23:32+00:00"
+ "updated": "2026-12-10T14:37+00:00"
 }
