@@ -1,6 +1,35 @@
 {
  "new": [
   {
+   "title": "Non-Singular Finite Orbit-Pair Coordinates for Rendezvous at Any Separation",
+   "authors": "Peters",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16553",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-11T07:42+00:00"
+  },
+  {
+   "title": "A Feasibility-Aware Attitude Trajectory Planner for Small Satellites",
+   "authors": "McKeen et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16983",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-11T07:42+00:00"
+  },
+  {
+   "title": "Modeling scattered and thermal emission light curves of exoplanets with Saturn-like rings: Implications for direct-imaging detection",
+   "authors": "Suganuma et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16517",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-11T07:42+00:00"
+  },
+  {
    "title": "CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation",
    "authors": "Wang et al.",
    "source": "arXiv",
@@ -89,32 +118,32 @@
  ],
  "recommend": [
   {
-   "title": "Assessment of dynamical models for transitioning from the Circular Restricted Three-Body Problem to an ephemeris model with applications",
-   "authors": "Park et al.",
-   "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-023-10178-9",
-   "citations": 32,
+   "title": "Low Thrust Minimum-Fuel Orbital Transfer: A Homotopic Approach",
+   "authors": "Haberkorn et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.4022",
+   "citations": 210,
    "labels": [],
-   "at": "2026-12-09T23:32+00:00"
+   "at": "2026-12-11T07:42+00:00"
   },
   {
-   "title": "Solar sail trajectory optimization of multi-asteroid rendezvous mission",
-   "authors": "Song et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2018.12.016",
-   "citations": 39,
-   "labels": [],
-   "at": "2026-12-09T23:32+00:00"
-  },
-  {
-   "title": "History of Space Shuttle Rendezvous and Proximity Operations",
-   "authors": "Goodman",
+   "title": "Shape-Based Algorithm for the Automated Design of Low-Thrust, Gravity Assist Trajectories",
+   "authors": "Petropoulos et al.",
    "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/1.19653",
-   "citations": 152,
+   "url": "https://doi.org/10.2514/1.13095",
+   "citations": 201,
    "labels": [],
-   "at": "2026-12-09T23:32+00:00"
+   "at": "2026-12-11T07:42+00:00"
+  },
+  {
+   "title": "Controlling the growth of future LEO debris populations with active debris removal",
+   "authors": "Liou et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2009.08.005",
+   "citations": 236,
+   "labels": [],
+   "at": "2026-12-11T07:42+00:00"
   }
  ],
- "updated": "2026-12-10T14:37+00:00"
+ "updated": "2026-12-11T07:42+00:00"
 }
