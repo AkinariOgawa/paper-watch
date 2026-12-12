@@ -1,6 +1,24 @@
 {
  "new": [
   {
+   "title": "Hybrid Analytical–Numerical Computation of Invariant Surfaces and Torus-to-Torus Heteroclinics",
+   "authors": "Li et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g010004",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-12T17:02+00:00"
+  },
+  {
+   "title": "The triangular libration points at first post-Newtonian order: gyroscopic stability, invariant libration spectrum, and resonance thresholds",
+   "authors": "Santos",
+   "source": "Celestial Mechanics and Dynamical Astronomy",
+   "url": "https://doi.org/10.1007/s10569-026-10347-6",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-12T17:02+00:00"
+  },
+  {
    "title": "End-of-life Disposal Dynamics Assessment for Lunar Distant Retrograde Orbits",
    "authors": "Chen et al.",
    "source": "Acta Astronautica",
@@ -167,5 +185,5 @@
    "at": "2026-12-12T01:41+00:00"
   }
  ],
- "updated": "2026-12-12T01:41+00:00"
+ "updated": "2026-12-12T17:02+00:00"
 }
