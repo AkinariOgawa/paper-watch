@@ -1,6 +1,28 @@
 {
  "new": [
   {
+   "title": "End-of-life Disposal Dynamics Assessment for Lunar Distant Retrograde Orbits",
+   "authors": "Chen et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2026.12.027",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-12T01:40+00:00"
+  },
+  {
+   "title": "Enabling independent European access to the lunar gateway NRHO: A round-trip architecture using a high-fidelity model",
+   "authors": "Burnichon et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2026.12.005",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-12T01:40+00:00"
+  },
+  {
    "title": "Non-Singular Finite Orbit-Pair Coordinates for Rendezvous at Any Separation",
    "authors": "Peters",
    "source": "arXiv",
@@ -118,32 +140,32 @@
  ],
  "recommend": [
   {
-   "title": "Low Thrust Minimum-Fuel Orbital Transfer: A Homotopic Approach",
-   "authors": "Haberkorn et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.4022",
-   "citations": 210,
-   "labels": [],
-   "at": "2026-12-11T07:42+00:00"
-  },
-  {
-   "title": "Shape-Based Algorithm for the Automated Design of Low-Thrust, Gravity Assist Trajectories",
-   "authors": "Petropoulos et al.",
-   "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/1.13095",
-   "citations": 201,
-   "labels": [],
-   "at": "2026-12-11T07:42+00:00"
-  },
-  {
-   "title": "Controlling the growth of future LEO debris populations with active debris removal",
-   "authors": "Liou et al.",
+   "title": "The case for robotic on-orbit servicing of spacecraft: Spacecraft reliability is a myth",
+   "authors": "Ellery et al.",
    "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2009.08.005",
-   "citations": 236,
+   "url": "https://doi.org/10.1016/j.actaastro.2008.01.042",
+   "citations": 120,
    "labels": [],
-   "at": "2026-12-11T07:42+00:00"
+   "at": "2026-12-12T01:41+00:00"
+  },
+  {
+   "title": "On the simulation of tether-nets for space debris capture with Vortex Dynamics",
+   "authors": "Botta et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2016.02.012",
+   "citations": 108,
+   "labels": [],
+   "at": "2026-12-12T01:41+00:00"
+  },
+  {
+   "title": "Multiple Poincaré sections method for finding the quasiperiodic orbits of the restricted three body problem",
+   "authors": "Kolemen et al.",
+   "source": "Celestial Mechanics and Dynamical Astronomy",
+   "url": "https://doi.org/10.1007/s10569-011-9383-x",
+   "citations": 69,
+   "labels": [],
+   "at": "2026-12-12T01:41+00:00"
   }
  ],
- "updated": "2026-12-11T07:42+00:00"
+ "updated": "2026-12-12T01:41+00:00"
 }
