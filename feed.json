@@ -158,32 +158,32 @@
  ],
  "recommend": [
   {
-   "title": "The case for robotic on-orbit servicing of spacecraft: Spacecraft reliability is a myth",
-   "authors": "Ellery et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2008.01.042",
-   "citations": 120,
+   "title": "Reliability-Based Soft Landing Trajectory Optimization near Asteroid with Uncertain Gravitational Field",
+   "authors": "Ren et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g000903",
+   "citations": 30,
    "labels": [],
-   "at": "2026-12-12T01:41+00:00"
+   "at": "2026-12-13T06:56+00:00"
   },
   {
-   "title": "On the simulation of tether-nets for space debris capture with Vortex Dynamics",
-   "authors": "Botta et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2016.02.012",
-   "citations": 108,
+   "title": "On-Orbit Servicing: A New Value Proposition for Satellite Design and Operation",
+   "authors": "Long et al.",
+   "source": "Journal of Spacecraft and Rockets",
+   "url": "https://doi.org/10.2514/1.27117",
+   "citations": 142,
    "labels": [],
-   "at": "2026-12-12T01:41+00:00"
+   "at": "2026-12-13T06:56+00:00"
   },
   {
-   "title": "Multiple Poincaré sections method for finding the quasiperiodic orbits of the restricted three body problem",
-   "authors": "Kolemen et al.",
-   "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-011-9383-x",
-   "citations": 69,
+   "title": "Active debris removal: Recent progress and current trends",
+   "authors": "Bonnal et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2012.11.009",
+   "citations": 330,
    "labels": [],
-   "at": "2026-12-12T01:41+00:00"
+   "at": "2026-12-13T06:56+00:00"
   }
  ],
- "updated": "2026-12-12T17:02+00:00"
+ "updated": "2026-12-13T06:56+00:00"
 }
