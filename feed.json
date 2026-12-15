@@ -1,6 +1,68 @@
 {
  "new": [
   {
+   "title": "Pretrained Approximators for Low-Thrust Trajectory Cost and Reachability",
+   "authors": "Zhang et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g010216",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-15T08:48+00:00"
+  },
+  {
+   "title": "Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets",
+   "authors": "Yang et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.22023",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-15T08:48+00:00"
+  },
+  {
+   "title": "Enhanced tether-length swing control for angular stabilization of a tether system in an elliptical orbit",
+   "authors": "Ledkov",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2026.12.038",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2026-12-15T08:48+00:00"
+  },
+  {
+   "title": "Predicting Mangrove Degradation with Multi-Sensor Satellite Data and Decision Tree Classifiers: A Data-Driven Approach to Mangrove Conservation for the region of Senegal, West Africa",
+   "authors": "Thangaraj et al.",
+   "source": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2026.12.038",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2026-12-15T08:48+00:00"
+  },
+  {
+   "title": "General AMD-stability criterion for multi-planet systems",
+   "authors": "Bodart et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.22319",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-15T08:48+00:00"
+  },
+  {
+   "title": "Projective geometry and relativistic effects in Keplerian orbits",
+   "authors": "Marín Fdez. de Capel et al.",
+   "source": "Celestial Mechanics and Dynamical Astronomy",
+   "url": "https://doi.org/10.1007/s10569-026-10346-7",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-15T08:48+00:00"
+  },
+  {
    "title": "Physics-Based Modeling and Simulation Framework for Variable-Topology Planetary Aerobot Analyses",
    "authors": "Vergari et al.",
    "source": "arXiv",
@@ -167,32 +229,32 @@
  ],
  "recommend": [
   {
-   "title": "Solar-sail trajectory design for multiple near-Earth asteroid exploration based on deep neural networks",
-   "authors": "Song et al.",
-   "source": "Aerospace Science and Technology",
-   "url": "https://doi.org/10.1016/j.ast.2019.04.056",
-   "citations": 82,
+   "title": "Fast Analysis of Multi-Asteroid Exploration Mission Using Multiple Electric Sails",
+   "authors": "Huo et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g006972",
+   "citations": 137,
    "labels": [],
-   "at": "2026-12-13T22:57+00:00"
+   "at": "2026-12-15T08:48+00:00"
   },
   {
-   "title": "Disturbance-Observer-Based Robust Relative Pose Control for Spacecraft Rendezvous and Proximity Operations Under Input Saturation",
-   "authors": "Sun et al.",
-   "source": "IEEE Transactions on Aerospace and Electronic Systems",
-   "url": "https://doi.org/10.1109/taes.2018.2798239",
-   "citations": 82,
+   "title": "The active space debris removal mission RemoveDebris. Part 2: In orbit operations",
+   "authors": "Aglietti et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2019.09.001",
+   "citations": 188,
    "labels": [],
-   "at": "2026-12-13T22:57+00:00"
+   "at": "2026-12-15T08:48+00:00"
   },
   {
-   "title": "An active debris removal parametric study for LEO environment remediation",
-   "authors": "Liou",
-   "source": "Advances in Space Research",
-   "url": "https://doi.org/10.1016/j.asr.2011.02.003",
-   "citations": 327,
+   "title": "Preliminary Design of Low-Thrust Multiple Gravity-Assist Trajectories",
+   "authors": "De Pascale et al.",
+   "source": "Journal of Spacecraft and Rockets",
+   "url": "https://doi.org/10.2514/1.19646",
+   "citations": 94,
    "labels": [],
-   "at": "2026-12-13T22:57+00:00"
+   "at": "2026-12-15T08:48+00:00"
   }
  ],
- "updated": "2026-12-14T10:53+00:00"
+ "updated": "2026-12-15T08:48+00:00"
 }
