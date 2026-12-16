@@ -1,6 +1,46 @@
 {
  "new": [
   {
+   "title": "Linear Stability of Lagrangian Solutions in the Planar Weak Force Three-Body Problem via Index Theory",
+   "authors": "Hu et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.24429",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-16T04:26+00:00"
+  },
+  {
+   "title": "Family-archive differential evolution for two-impulse Earth-Moon transfers in the bicircular four-body",
+   "authors": "Caritá et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.24227",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-16T04:26+00:00"
+  },
+  {
+   "title": "Adaptive On-board Tracking Window Scheduling for Autonomous Navigation in Cislunar Satellite Formations",
+   "authors": "Turan et al.",
+   "source": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2026.12.035",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-16T04:26+00:00"
+  },
+  {
+   "title": "Regularization of global surfaces of section for Reeb flows: criteria, obstructions and applications",
+   "authors": "Liu et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.23723",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-16T04:26+00:00"
+  },
+  {
    "title": "Pretrained Approximators for Low-Thrust Trajectory Cost and Reachability",
    "authors": "Zhang et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
@@ -229,32 +269,32 @@
  ],
  "recommend": [
   {
-   "title": "Fast Analysis of Multi-Asteroid Exploration Mission Using Multiple Electric Sails",
-   "authors": "Huo et al.",
+   "title": "Fractional-Order Tension Control Law for Deployment of Space Tether System",
+   "authors": "Sun et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g006972",
-   "citations": 137,
+   "url": "https://doi.org/10.2514/1.g000496",
+   "citations": 108,
    "labels": [],
-   "at": "2026-12-15T08:48+00:00"
+   "at": "2026-12-16T04:26+00:00"
   },
   {
-   "title": "The active space debris removal mission RemoveDebris. Part 2: In orbit operations",
-   "authors": "Aglietti et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2019.09.001",
-   "citations": 188,
+   "title": "Optimal Low-Thrust Escape Trajectories Using Gravity Assist",
+   "authors": "Casalino et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/2.4451",
+   "citations": 130,
    "labels": [],
-   "at": "2026-12-15T08:48+00:00"
+   "at": "2026-12-16T04:26+00:00"
   },
   {
-   "title": "Preliminary Design of Low-Thrust Multiple Gravity-Assist Trajectories",
-   "authors": "De Pascale et al.",
-   "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/1.19646",
-   "citations": 94,
+   "title": "Forecasting-based data-driven model-free adaptive sliding mode attitude control of combined spacecraft",
+   "authors": "Gao et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2019.01.004",
+   "citations": 74,
    "labels": [],
-   "at": "2026-12-15T08:48+00:00"
+   "at": "2026-12-16T04:26+00:00"
   }
  ],
- "updated": "2026-12-15T08:48+00:00"
+ "updated": "2026-12-16T04:26+00:00"
 }
