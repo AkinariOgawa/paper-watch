@@ -1,6 +1,37 @@
 {
  "new": [
   {
+   "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+   "authors": "Litteri et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.27035",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-17T10:11+00:00"
+  },
+  {
+   "title": "Koopman Amplitudes and Floquet Asymptotics of Oscillatory Reaction--Diffusion Patterns",
+   "authors": "Xu",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26786",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2026-12-17T10:11+00:00"
+  },
+  {
+   "title": "Higher-order effects in the dynamics of hierarchical triple systems. IV. Quadrupole-post-Newtonian Cross Terms",
+   "authors": "Will",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26925",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-17T10:11+00:00"
+  },
+  {
    "title": "Robust Leveling Control for a Mobile Free-Floating Testbed",
    "authors": "Middelberg et al.",
    "source": "arXiv",
@@ -329,5 +360,5 @@
    "at": "2026-12-16T23:08+00:00"
   }
  ],
- "updated": "2026-12-17T03:21+00:00"
+ "updated": "2026-12-17T10:11+00:00"
 }
