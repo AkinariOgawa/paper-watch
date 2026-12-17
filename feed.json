@@ -1,6 +1,39 @@
 {
  "new": [
   {
+   "title": "Robust Leveling Control for a Mobile Free-Floating Testbed",
+   "authors": "Middelberg et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26312",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-17T03:21+00:00"
+  },
+  {
+   "title": "Automated Space Mission Design via Agentic Loops",
+   "authors": "Takubo et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.25639",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-17T03:21+00:00"
+  },
+  {
+   "title": "Faster and larger vertical drift trajectories in the SR3BP using 2-round transition maps",
+   "authors": "Delshams et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.26334",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-17T03:21+00:00"
+  },
+  {
    "title": "Linear Stability of Lagrangian Solutions in the Planar Weak Force Three-Body Problem via Index Theory",
    "authors": "Hu et al.",
    "source": "arXiv",
@@ -296,5 +329,5 @@
    "at": "2026-12-16T23:08+00:00"
   }
  ],
- "updated": "2026-12-16T23:08+00:00"
+ "updated": "2026-12-17T03:21+00:00"
 }
