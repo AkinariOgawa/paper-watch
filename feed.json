@@ -1,6 +1,17 @@
 {
  "new": [
   {
+   "title": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+   "authors": "Pampaloni et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29012",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2026-12-18T06:47+00:00"
+  },
+  {
    "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
    "authors": "Litteri et al.",
    "source": "arXiv",
@@ -360,5 +371,5 @@
    "at": "2026-12-18T00:51+00:00"
   }
  ],
- "updated": "2026-12-18T00:51+00:00"
+ "updated": "2026-12-18T06:47+00:00"
 }
