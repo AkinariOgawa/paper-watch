@@ -344,32 +344,32 @@
  ],
  "recommend": [
   {
-   "title": "A reduced-order model of thermoacoustic instability in solid rocket motors",
-   "authors": "Wang et al.",
-   "source": "Aerospace Science and Technology",
-   "url": "https://doi.org/10.1016/j.ast.2019.105615",
-   "citations": 30,
-   "labels": [],
-   "at": "2026-12-18T00:51+00:00"
-  },
-  {
-   "title": "Solar Sail Kinetic Energy Impactor Trajectory Optimization for an Asteroid-Deflection Mission",
-   "authors": "Dachwald et al.",
-   "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/1.22586",
-   "citations": 40,
-   "labels": [],
-   "at": "2026-12-18T00:51+00:00"
-  },
-  {
-   "title": "Ion Beam Shepherd for Contactless Space Debris Removal",
-   "authors": "Bombardelli et al.",
+   "title": "Adaptive Postcapture Backstepping Control for Tumbling Tethered Space Robot–Target Combination",
+   "authors": "Huang et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.51832",
-   "citations": 195,
+   "url": "https://doi.org/10.2514/1.g001309",
+   "citations": 136,
    "labels": [],
-   "at": "2026-12-18T00:51+00:00"
+   "at": "2026-12-18T22:54+00:00"
+  },
+  {
+   "title": "Initial three-dimensional low-thrust trajectory design",
+   "authors": "Taheri et al.",
+   "source": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2015.11.034",
+   "citations": 100,
+   "labels": [],
+   "at": "2026-12-18T22:54+00:00"
+  },
+  {
+   "title": "Relative Motion Dynamics in the Restricted Three-Body Problem",
+   "authors": "Franzini et al.",
+   "source": "Journal of Spacecraft and Rockets",
+   "url": "https://doi.org/10.2514/1.a34390",
+   "citations": 46,
+   "labels": [],
+   "at": "2026-12-18T22:54+00:00"
   }
  ],
- "updated": "2026-12-18T06:47+00:00"
+ "updated": "2026-12-18T22:54+00:00"
 }
