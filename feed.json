@@ -333,32 +333,32 @@
  ],
  "recommend": [
   {
-   "title": "Dynamics and control of tethered satellite systems",
-   "authors": "Misra",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2008.06.020",
-   "citations": 117,
+   "title": "A reduced-order model of thermoacoustic instability in solid rocket motors",
+   "authors": "Wang et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2019.105615",
+   "citations": 30,
    "labels": [],
-   "at": "2026-12-16T23:08+00:00"
+   "at": "2026-12-18T00:51+00:00"
   },
   {
-   "title": "Hidden Genes Genetic Algorithm for Multi-Gravity-Assist Trajectories Optimization",
-   "authors": "Gad et al.",
+   "title": "Solar Sail Kinetic Energy Impactor Trajectory Optimization for an Asteroid-Deflection Mission",
+   "authors": "Dachwald et al.",
    "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/1.52642",
-   "citations": 71,
+   "url": "https://doi.org/10.2514/1.22586",
+   "citations": 40,
    "labels": [],
-   "at": "2026-12-16T23:08+00:00"
+   "at": "2026-12-18T00:51+00:00"
   },
   {
-   "title": "Koopman-Operator-Based Attitude Dynamics and Control on SO(3)",
-   "authors": "Chen et al.",
+   "title": "Ion Beam Shepherd for Contactless Space Debris Removal",
+   "authors": "Bombardelli et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g005006",
-   "citations": 47,
+   "url": "https://doi.org/10.2514/1.51832",
+   "citations": 195,
    "labels": [],
-   "at": "2026-12-16T23:08+00:00"
+   "at": "2026-12-18T00:51+00:00"
   }
  ],
- "updated": "2026-12-17T10:11+00:00"
+ "updated": "2026-12-18T00:51+00:00"
 }
