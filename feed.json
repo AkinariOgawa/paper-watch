@@ -344,32 +344,32 @@
  ],
  "recommend": [
   {
-   "title": "Adaptive Postcapture Backstepping Control for Tumbling Tethered Space Robot–Target Combination",
-   "authors": "Huang et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g001309",
-   "citations": 136,
-   "labels": [],
-   "at": "2026-12-18T22:54+00:00"
-  },
-  {
-   "title": "Initial three-dimensional low-thrust trajectory design",
-   "authors": "Taheri et al.",
-   "source": "Advances in Space Research",
-   "url": "https://doi.org/10.1016/j.asr.2015.11.034",
-   "citations": 100,
-   "labels": [],
-   "at": "2026-12-18T22:54+00:00"
-  },
-  {
-   "title": "Relative Motion Dynamics in the Restricted Three-Body Problem",
-   "authors": "Franzini et al.",
+   "title": "Preliminary Design of Multiple Gravity-Assist Trajectories",
+   "authors": "Vasile et al.",
    "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/1.a34390",
-   "citations": 46,
+   "url": "https://doi.org/10.2514/1.17413",
+   "citations": 138,
    "labels": [],
-   "at": "2026-12-18T22:54+00:00"
+   "at": "2026-12-19T22:20+00:00"
+  },
+  {
+   "title": "Model predictive control for autonomous rendezvous and docking with a tumbling target",
+   "authors": "Li et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2017.07.022",
+   "citations": 130,
+   "labels": [],
+   "at": "2026-12-19T22:20+00:00"
+  },
+  {
+   "title": "Space debris removal – Review of technologies and techniques. Flexible or virtual connection between space debris and service spacecraft",
+   "authors": "Svotina et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2022.09.027",
+   "citations": 101,
+   "labels": [],
+   "at": "2026-12-19T22:20+00:00"
   }
  ],
- "updated": "2026-12-18T22:54+00:00"
+ "updated": "2026-12-19T22:20+00:00"
 }
