@@ -1,6 +1,17 @@
 {
  "new": [
   {
+   "title": "Multi-objective On-orbit Assembly Sequence Planning for Large Space Structures Based on a Hybrid Ant Colony-Immune Clonal Algorithm",
+   "authors": "Zhou et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2026.114608",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-20T13:33+00:00"
+  },
+  {
    "title": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
    "authors": "Pampaloni et al.",
    "source": "arXiv",
@@ -371,5 +382,5 @@
    "at": "2026-12-19T22:20+00:00"
   }
  ],
- "updated": "2026-12-19T22:20+00:00"
+ "updated": "2026-12-20T13:33+00:00"
 }
