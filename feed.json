@@ -1,6 +1,26 @@
 {
  "new": [
   {
+   "title": "Surveying three-body brake orbits",
+   "authors": "Hristov et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.31057",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-21T09:17+00:00"
+  },
+  {
+   "title": "PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose",
+   "authors": "Ji",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.30626",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-21T09:17+00:00"
+  },
+  {
    "title": "Multi-objective On-orbit Assembly Sequence Planning for Large Space Structures Based on a Hybrid Ant Colony-Immune Clonal Algorithm",
    "authors": "Zhou et al.",
    "source": "Aerospace Science and Technology",
@@ -382,5 +402,5 @@
    "at": "2026-12-20T22:34+00:00"
   }
  ],
- "updated": "2026-12-20T22:34+00:00"
+ "updated": "2026-12-21T09:17+00:00"
 }
