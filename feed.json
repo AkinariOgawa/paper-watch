@@ -488,32 +488,32 @@
  ],
  "recommend": [
   {
-   "title": "Low-Thrust Minimum-Fuel Optimization in the Circular Restricted Three-Body Problem",
+   "title": "Optimal transfers between unstable periodic orbits using invariant manifolds",
+   "authors": "Davis et al.",
+   "source": "Celestial Mechanics and Dynamical Astronomy",
+   "url": "https://doi.org/10.1007/s10569-010-9327-x",
+   "citations": 62,
+   "labels": [],
+   "at": "2026-12-22T22:12+00:00"
+  },
+  {
+   "title": "Dynamics Analysis and Controller Design for Maneuverable Tethered Space Net Robot",
    "authors": "Zhang et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g001080",
-   "citations": 157,
+   "url": "https://doi.org/10.2514/1.g002656",
+   "citations": 80,
    "labels": [],
-   "at": "2026-12-22T01:38+00:00"
+   "at": "2026-12-22T22:12+00:00"
   },
   {
-   "title": "DESIGN AND DEPLOYMENT OF A SPACE ELEVATOR",
-   "authors": "Edwards",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/s0094-5765(00)00111-9",
-   "citations": 137,
-   "labels": [],
-   "at": "2026-12-22T01:38+00:00"
-  },
-  {
-   "title": "Jovian tour design for orbiter and lander missions to Europa",
+   "title": "A fast tour design method using non-tangent v-infinity leveraging transfer",
    "authors": "Campagnola et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2014.02.005",
-   "citations": 37,
+   "source": "Celestial Mechanics and Dynamical Astronomy",
+   "url": "https://doi.org/10.1007/s10569-010-9295-1",
+   "citations": 36,
    "labels": [],
-   "at": "2026-12-22T01:38+00:00"
+   "at": "2026-12-22T22:12+00:00"
   }
  ],
- "updated": "2026-12-22T09:12+00:00"
+ "updated": "2026-12-22T22:12+00:00"
 }
