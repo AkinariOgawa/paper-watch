@@ -1,6 +1,119 @@
 {
  "new": [
   {
+   "title": "Cooperative approach control of tethered robots for space debris capture",
+   "authors": "Urushihara et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0326-4",
+   "citations": 0,
+   "labels": [
+    "OOS",
+    "My research"
+   ],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Information-Driven Design of Cislunar Orbital Architectures for Lunar Surface Observation",
+   "authors": "Muralidharan et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.34934",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Non integrable circular billiards",
+   "authors": "Kamphorst et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.34771",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Characterization of escape performance of Sun-facing E-sail from circular heliocentric orbits",
+   "authors": "Quarta et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0330-8",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Orbit maneuver detection algorithm with space-based angles-only measurements",
+   "authors": "Deng et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0329-1",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Design of elliptical lunar frozen orbits with high accuracy",
+   "authors": "Ortore et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0327-3",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Reconfiguration of pivoting cube ensembles under local sensing constraints using geometric deep learning",
+   "authors": "Dobreva et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0324-6",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "The Keplerian traveling salesperson problem",
+   "authors": "Bannach et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0325-5",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Self-scheduled impulsive maneuver strategy for spacecraft pursuit–evasion game via a hierarchical reinforcement learning approach",
+   "authors": "Yuan et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0331-7",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Coverage-based optimal cooperative guidance strategy for multiple missiles against maneuverability-superior targets",
+   "authors": "Tang et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0332-6",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "A hybrid intelligent attitude control framework for spacecraft enhanced by generalized neural network prediction",
+   "authors": "Wang et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0333-5",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
+   "title": "Adapting critic match loss landscape visualization to off-policy reinforcement learning",
+   "authors": "Liu et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-026-0319-3",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-22T09:12+00:00"
+  },
+  {
    "title": "Surveying three-body brake orbits",
    "authors": "Hristov et al.",
    "source": "arXiv",
@@ -402,5 +515,5 @@
    "at": "2026-12-22T01:38+00:00"
   }
  ],
- "updated": "2026-12-22T01:38+00:00"
+ "updated": "2026-12-22T09:12+00:00"
 }
