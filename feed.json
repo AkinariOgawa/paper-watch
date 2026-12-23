@@ -1,6 +1,17 @@
 {
  "new": [
   {
+   "title": "A simplified engineering algorithm for collision risk assessment and classification of LEO satellites",
+   "authors": "Toson",
+   "source": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2026.12.079",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2026-12-23T23:16+00:00"
+  },
+  {
    "title": "Linear and KAM stability of spatial three-body orbits, and their continuation to unequal masses",
    "authors": "Chen et al.",
    "source": "arXiv",
@@ -489,47 +500,36 @@
     "OOS"
    ],
    "at": "2026-12-09T03:44+00:00"
-  },
-  {
-   "title": "Reachable Set Boundary Tracing in the Low-Thrust Three-Body Problem via Costate Continuation",
-   "authors": "Funke et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g010275",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-08T18:14+00:00"
   }
  ],
  "recommend": [
   {
-   "title": "Optimal transfers between unstable periodic orbits using invariant manifolds",
-   "authors": "Davis et al.",
-   "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-010-9327-x",
-   "citations": 62,
+   "title": "Resonance transitions associated to weak capture in the restricted three-body problem",
+   "authors": "Belbruno et al.",
+   "source": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2008.01.018",
+   "citations": 56,
    "labels": [],
-   "at": "2026-12-22T22:12+00:00"
+   "at": "2026-12-23T23:17+00:00"
   },
   {
-   "title": "Dynamics Analysis and Controller Design for Maneuverable Tethered Space Net Robot",
-   "authors": "Zhang et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g002656",
-   "citations": 80,
+   "title": "Modeling, robust control synthesis and worst-case analysis for an on-orbit servicing mission with large flexible spacecraft",
+   "authors": "Rodrigues et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2022.107865",
+   "citations": 58,
    "labels": [],
-   "at": "2026-12-22T22:12+00:00"
+   "at": "2026-12-23T23:17+00:00"
   },
   {
-   "title": "A fast tour design method using non-tangent v-infinity leveraging transfer",
-   "authors": "Campagnola et al.",
+   "title": "Study of lunar gravity assist orbits in the restricted four-body problem",
+   "authors": "Qi et al.",
    "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-010-9295-1",
-   "citations": 36,
+   "url": "https://doi.org/10.1007/s10569-016-9686-z",
+   "citations": 40,
    "labels": [],
-   "at": "2026-12-22T22:12+00:00"
+   "at": "2026-12-23T23:17+00:00"
   }
  ],
- "updated": "2026-12-23T10:30+00:00"
+ "updated": "2026-12-23T23:17+00:00"
 }
