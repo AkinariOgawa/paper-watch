@@ -1,6 +1,46 @@
 {
  "new": [
   {
+   "title": "Linear and KAM stability of spatial three-body orbits, and their continuation to unequal masses",
+   "authors": "Chen et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.37210",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-23T10:30+00:00"
+  },
+  {
+   "title": "Sparse Identification of Nonlinear Dynamics with Depth-Adaptive Libraries of Composed Elementary Functions",
+   "authors": "Palombo et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.37400",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2026-12-23T10:30+00:00"
+  },
+  {
+   "title": "Infinitely Many Periodic Solutions for a Price Model with Two Delays",
+   "authors": "Balázs et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.36547",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-23T10:30+00:00"
+  },
+  {
+   "title": "LICIACube Navigation: Guiding Italy’s First Deep Space CubeSat to Document DART’s Impact",
+   "authors": "Zannoni et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g009541",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-23T10:30+00:00"
+  },
+  {
    "title": "Automated Discovery and Optimization of Heliocentric Orbits for Space Weather Monitoring",
    "authors": "Camporeale et al.",
    "source": "arXiv",
@@ -460,39 +500,6 @@
     "Astrodynamics"
    ],
    "at": "2026-12-08T18:14+00:00"
-  },
-  {
-   "title": "Learning Linear Time-Varying Koopman Models for Constrained Nonlinear Optimal Control",
-   "authors": "Xu et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g009973",
-   "citations": 0,
-   "labels": [
-    "My research"
-   ],
-   "at": "2026-12-08T18:14+00:00"
-  },
-  {
-   "title": "Enhanced dynamical modeling of low-energy science orbits in the Saturnian multi-moon system",
-   "authors": "Pozzi et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.11278",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-08T18:14+00:00"
-  },
-  {
-   "title": "Anderson-Weber is not asymptotically optimal for symmetric rendezvous on complete graphs",
-   "authors": "Du",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.11388",
-   "citations": 0,
-   "labels": [
-    "OOS"
-   ],
-   "at": "2026-12-08T18:14+00:00"
   }
  ],
  "recommend": [
@@ -524,5 +531,5 @@
    "at": "2026-12-22T22:12+00:00"
   }
  ],
- "updated": "2026-12-23T02:37+00:00"
+ "updated": "2026-12-23T10:30+00:00"
 }
