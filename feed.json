@@ -1,6 +1,45 @@
 {
  "new": [
   {
+   "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design",
+   "authors": "Brosius et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.40340",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics",
+    "OOS"
+   ],
+   "at": "2026-12-25T06:30+00:00"
+  },
+  {
+   "title": "Maximally superintegrable Hamiltonian systems at a 1:2 resonant equilibrium",
+   "authors": "Mastev et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.40967",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-25T06:30+00:00"
+  },
+  {
+   "title": "Right-handedness on strictly convex energy levels and a conjecture of Ghys",
+   "authors": "Hryniewicz et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41346",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-25T06:30+00:00"
+  },
+  {
+   "title": "Algebraic limit cycles of every even degree in cubic polynomial systems",
+   "authors": "Liu et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.40505",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-25T06:30+00:00"
+  },
+  {
    "title": "A simplified engineering algorithm for collision risk assessment and classification of LEO satellites",
    "authors": "Toson",
    "source": "Advances in Space Research",
@@ -458,48 +497,6 @@
    "citations": 0,
    "labels": [],
    "at": "2026-12-11T07:42+00:00"
-  },
-  {
-   "title": "CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation",
-   "authors": "Wang et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.14830",
-   "citations": 0,
-   "labels": [
-    "OOS"
-   ],
-   "at": "2026-12-10T14:37+00:00"
-  },
-  {
-   "title": "Event-Based Optimal Planning and Scheduling for Satellite Maintenance Under Stochastic Service Demand",
-   "authors": "Patnala et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.13294",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-09T07:29+00:00"
-  },
-  {
-   "title": "Perturbed Low-Thrust Transfers with Gauged Orbital Elements",
-   "authors": "Gurfil",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.12976",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-09T07:29+00:00"
-  },
-  {
-   "title": "Contact Dynamics on Lipschitz Hypersurfaces",
-   "authors": "Matijević",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.12231",
-   "citations": 0,
-   "labels": [
-    "OOS"
-   ],
-   "at": "2026-12-09T03:44+00:00"
   }
  ],
  "recommend": [
@@ -531,5 +528,5 @@
    "at": "2026-12-24T23:37+00:00"
   }
  ],
- "updated": "2026-12-24T23:37+00:00"
+ "updated": "2026-12-25T06:30+00:00"
 }
