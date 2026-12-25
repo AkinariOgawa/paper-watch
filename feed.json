@@ -1,6 +1,18 @@
 {
  "new": [
   {
+   "title": "Efficient Unified Koopman Framework for Analytic Circular Restricted Three-Body Dynamics Approximation",
+   "authors": "Wang et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g010135",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics",
+    "My research"
+   ],
+   "at": "2026-12-25T14:55+00:00"
+  },
+  {
    "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design",
    "authors": "Brosius et al.",
    "source": "arXiv",
@@ -488,15 +500,6 @@
    "citations": 0,
    "labels": [],
    "at": "2026-12-11T07:42+00:00"
-  },
-  {
-   "title": "Modeling scattered and thermal emission light curves of exoplanets with Saturn-like rings: Implications for direct-imaging detection",
-   "authors": "Suganuma et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.16517",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-11T07:42+00:00"
   }
  ],
  "recommend": [
@@ -528,5 +531,5 @@
    "at": "2026-12-24T23:37+00:00"
   }
  ],
- "updated": "2026-12-25T06:30+00:00"
+ "updated": "2026-12-25T14:55+00:00"
 }
