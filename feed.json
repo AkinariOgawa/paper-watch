@@ -1,6 +1,17 @@
 {
  "new": [
   {
+   "title": "Angles-Only Relative Orbit Determination via Batch Unscented Filtering",
+   "authors": "Scalvini et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2026.114669",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-25T20:40+00:00"
+  },
+  {
    "title": "Efficient Unified Koopman Framework for Analytic Circular Restricted Three-Body Dynamics Approximation",
    "authors": "Wang et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
@@ -491,15 +502,6 @@
     "OOS"
    ],
    "at": "2026-12-11T07:42+00:00"
-  },
-  {
-   "title": "A Feasibility-Aware Attitude Trajectory Planner for Small Satellites",
-   "authors": "McKeen et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.16983",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-11T07:42+00:00"
   }
  ],
  "recommend": [
@@ -531,5 +533,5 @@
    "at": "2026-12-24T23:37+00:00"
   }
  ],
- "updated": "2026-12-25T14:55+00:00"
+ "updated": "2026-12-25T20:40+00:00"
 }
