@@ -506,32 +506,32 @@
  ],
  "recommend": [
   {
-   "title": "Future in-orbit servicing operations in the space traffic management context",
-   "authors": "Opromolla et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2024.05.007",
-   "citations": 46,
-   "labels": [],
-   "at": "2026-12-24T23:37+00:00"
-  },
-  {
-   "title": "Flybys in the planar, circular, restricted, three-body problem",
-   "authors": "Campagnola et al.",
+   "title": "Minimum fuel control of the planar circular restricted three-body problem",
+   "authors": "Caillau et al.",
    "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-012-9427-x",
-   "citations": 50,
+   "url": "https://doi.org/10.1007/s10569-012-9443-x",
+   "citations": 51,
    "labels": [],
-   "at": "2026-12-24T23:37+00:00"
+   "at": "2026-12-26T01:23+00:00"
   },
   {
-   "title": "Gravity-Assist Maneuvers Augmented by the Lorentz Force",
-   "authors": "Streetman et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.35676",
-   "citations": 33,
+   "title": "Chance-constrained Model Predictive Control for Near Rectilinear Halo Orbit spacecraft rendezvous",
+   "authors": "Sanchez et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2020.105827",
+   "citations": 69,
    "labels": [],
-   "at": "2026-12-24T23:37+00:00"
+   "at": "2026-12-26T01:23+00:00"
+  },
+  {
+   "title": "Automated Design of Aerogravity-Assist Trajectories",
+   "authors": "Bonfiglio et al.",
+   "source": "Journal of Spacecraft and Rockets",
+   "url": "https://doi.org/10.2514/2.3649",
+   "citations": 39,
+   "labels": [],
+   "at": "2026-12-26T01:23+00:00"
   }
  ],
- "updated": "2026-12-25T20:40+00:00"
+ "updated": "2026-12-26T01:23+00:00"
 }
