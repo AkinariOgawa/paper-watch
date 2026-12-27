@@ -1,6 +1,17 @@
 {
  "new": [
   {
+   "title": "Dual-Layer Sliding Mode Guidance with Geometric Constraints for High-Orbit Spacecraft Terminal Proximity Operations",
+   "authors": "Cheng et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2026.114674",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-27T13:39+00:00"
+  },
+  {
    "title": "Angles-Only Relative Orbit Determination via Batch Unscented Filtering",
    "authors": "Scalvini et al.",
    "source": "Aerospace Science and Technology",
@@ -491,17 +502,6 @@
     "Astrodynamics"
    ],
    "at": "2026-12-12T01:40+00:00"
-  },
-  {
-   "title": "Non-Singular Finite Orbit-Pair Coordinates for Rendezvous at Any Separation",
-   "authors": "Peters",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.16553",
-   "citations": 0,
-   "labels": [
-    "OOS"
-   ],
-   "at": "2026-12-11T07:42+00:00"
   }
  ],
  "recommend": [
@@ -533,5 +533,5 @@
    "at": "2026-12-26T23:48+00:00"
   }
  ],
- "updated": "2026-12-26T23:48+00:00"
+ "updated": "2026-12-27T13:39+00:00"
 }
