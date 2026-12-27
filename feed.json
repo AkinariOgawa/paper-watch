@@ -506,32 +506,32 @@
  ],
  "recommend": [
   {
-   "title": "Transfer design between neighborhoods of planetary moons in the circular restricted three-body problem: the moon-to-moon analytical transfer method",
-   "authors": "Canales et al.",
+   "title": "Fuel-Optimal Low-Thrust Trajectory Optimization Using Indirect Method and Successive Convex Programming",
+   "authors": "Tang et al.",
+   "source": "IEEE Transactions on Aerospace and Electronic Systems",
+   "url": "https://doi.org/10.1109/taes.2018.2803558",
+   "citations": 109,
+   "labels": [],
+   "at": "2026-12-27T22:59+00:00"
+  },
+  {
+   "title": "The use of invariant manifolds for transfers between unstable periodic orbits of different energies",
+   "authors": "Davis et al.",
    "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-021-10031-x",
-   "citations": 31,
+   "url": "https://doi.org/10.1007/s10569-010-9285-3",
+   "citations": 44,
    "labels": [],
-   "at": "2026-12-26T23:48+00:00"
+   "at": "2026-12-27T22:59+00:00"
   },
   {
-   "title": "A universal on-orbit servicing system used in the geostationary orbit",
-   "authors": "Xu et al.",
-   "source": "Advances in Space Research",
-   "url": "https://doi.org/10.1016/j.asr.2011.02.012",
-   "citations": 100,
+   "title": "Contact Dynamics Modeling and Simulation of Tether Nets for Space-Debris Capture",
+   "authors": "Botta et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g000677",
+   "citations": 114,
    "labels": [],
-   "at": "2026-12-26T23:48+00:00"
-  },
-  {
-   "title": "Interplanetary Flyby Mission Optimization Using a Hybrid Global-Local Search Method",
-   "authors": "Crain et al.",
-   "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/2.3607",
-   "citations": 37,
-   "labels": [],
-   "at": "2026-12-26T23:48+00:00"
+   "at": "2026-12-27T22:59+00:00"
   }
  ],
- "updated": "2026-12-27T13:39+00:00"
+ "updated": "2026-12-27T22:59+00:00"
 }
