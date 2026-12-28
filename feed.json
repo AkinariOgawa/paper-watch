@@ -1,6 +1,28 @@
 {
  "new": [
   {
+   "title": "Stochastic Differential Dynamic Programming for Trajectory Optimization Under Partial Observability",
+   "authors": "Fujiwara et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g010208",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-28T22:44+00:00"
+  },
+  {
+   "title": "Flexible Safety-Critical Control for Collaborative Spacecraft Proximity Operations Under Spatiotemporal Constraints",
+   "authors": "Li et al.",
+   "source": "IEEE Transactions on Aerospace and Electronic Systems",
+   "url": "https://doi.org/10.1109/taes.2026.3768517",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-28T22:44+00:00"
+  },
+  {
    "title": "Dual-Layer Sliding Mode Guidance with Geometric Constraints for High-Orbit Spacecraft Terminal Proximity Operations",
    "authors": "Cheng et al.",
    "source": "Aerospace Science and Technology",
@@ -480,58 +502,36 @@
    "citations": 0,
    "labels": [],
    "at": "2026-12-12T17:02+00:00"
-  },
-  {
-   "title": "End-of-life Disposal Dynamics Assessment for Lunar Distant Retrograde Orbits",
-   "authors": "Chen et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2026.12.027",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-12T01:40+00:00"
-  },
-  {
-   "title": "Enabling independent European access to the lunar gateway NRHO: A round-trip architecture using a high-fidelity model",
-   "authors": "Burnichon et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2026.12.005",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-12T01:40+00:00"
   }
  ],
  "recommend": [
   {
-   "title": "Fuel-Optimal Low-Thrust Trajectory Optimization Using Indirect Method and Successive Convex Programming",
-   "authors": "Tang et al.",
-   "source": "IEEE Transactions on Aerospace and Electronic Systems",
-   "url": "https://doi.org/10.1109/taes.2018.2803558",
-   "citations": 109,
-   "labels": [],
-   "at": "2026-12-27T22:59+00:00"
-  },
-  {
-   "title": "The use of invariant manifolds for transfers between unstable periodic orbits of different energies",
-   "authors": "Davis et al.",
-   "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-010-9285-3",
-   "citations": 44,
-   "labels": [],
-   "at": "2026-12-27T22:59+00:00"
-  },
-  {
-   "title": "Contact Dynamics Modeling and Simulation of Tether Nets for Space-Debris Capture",
-   "authors": "Botta et al.",
+   "title": "Flight Demonstration of Autonomous Noncooperative Rendezvous in Low Earth Orbit",
+   "authors": "Gaias et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g000677",
-   "citations": 114,
+   "url": "https://doi.org/10.2514/1.g003239",
+   "citations": 81,
    "labels": [],
-   "at": "2026-12-27T22:59+00:00"
+   "at": "2026-12-28T22:44+00:00"
+  },
+  {
+   "title": "A sensitivity study of the effectiveness of active debris removal in LEO",
+   "authors": "Liou et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2008.07.009",
+   "citations": 160,
+   "labels": [],
+   "at": "2026-12-28T22:44+00:00"
+  },
+  {
+   "title": "Artificial equilibrium points for a generalized sail in the circular restricted three-body problem",
+   "authors": "Aliasi et al.",
+   "source": "Celestial Mechanics and Dynamical Astronomy",
+   "url": "https://doi.org/10.1007/s10569-011-9366-y",
+   "citations": 41,
+   "labels": [],
+   "at": "2026-12-28T22:44+00:00"
   }
  ],
- "updated": "2026-12-27T22:59+00:00"
+ "updated": "2026-12-28T22:44+00:00"
 }
