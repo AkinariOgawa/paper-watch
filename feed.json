@@ -1,6 +1,50 @@
 {
  "new": [
   {
+   "title": "Robustness of cislunar transfers using sequences of lobe dynamics",
+   "authors": "Oi et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.42777",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-29T04:44+00:00"
+  },
+  {
+   "title": "Contractive Transformers for Three-Body Trajectory Optimization with Conformally Certified Predictions",
+   "authors": "Ngonsamrong et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41818",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-29T04:44+00:00"
+  },
+  {
+   "title": "Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control",
+   "authors": "Takada et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.42713",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2026-12-29T04:44+00:00"
+  },
+  {
+   "title": "Waists at binary collisions and a mass threshold for two-letter orbits of the strong-force three-body problem",
+   "authors": "Stavriianov",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.42198",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-29T04:44+00:00"
+  },
+  {
    "title": "Stochastic Differential Dynamic Programming for Trajectory Optimization Under Partial Observability",
    "authors": "Fujiwara et al.",
    "source": "Journal of Guidance, Control, and Dynamics",
@@ -466,42 +510,6 @@
    "citations": 0,
    "labels": [],
    "at": "2026-12-15T08:48+00:00"
-  },
-  {
-   "title": "Projective geometry and relativistic effects in Keplerian orbits",
-   "authors": "Marín Fdez. de Capel et al.",
-   "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-026-10346-7",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-15T08:48+00:00"
-  },
-  {
-   "title": "Physics-Based Modeling and Simulation Framework for Variable-Topology Planetary Aerobot Analyses",
-   "authors": "Vergari et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.18637",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-14T10:53+00:00"
-  },
-  {
-   "title": "Hybrid Analytical–Numerical Computation of Invariant Surfaces and Torus-to-Torus Heteroclinics",
-   "authors": "Li et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g010004",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-12T17:02+00:00"
-  },
-  {
-   "title": "The triangular libration points at first post-Newtonian order: gyroscopic stability, invariant libration spectrum, and resonance thresholds",
-   "authors": "Santos",
-   "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-026-10347-6",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-12T17:02+00:00"
   }
  ],
  "recommend": [
@@ -533,5 +541,5 @@
    "at": "2026-12-28T22:44+00:00"
   }
  ],
- "updated": "2026-12-28T22:44+00:00"
+ "updated": "2026-12-29T04:44+00:00"
 }
