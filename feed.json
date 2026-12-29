@@ -1,6 +1,18 @@
 {
  "new": [
   {
+   "title": "Satellite Low-Thrust Maneuver Reconstruction using SINDy-Inspired Sparse Identification Methods",
+   "authors": "Zhou et al.",
+   "source": "Aerospace Science and Technology",
+   "url": "https://doi.org/10.1016/j.ast.2026.114683",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics",
+    "My research"
+   ],
+   "at": "2026-12-29T21:21+00:00"
+  },
+  {
    "title": "In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing",
    "authors": "Chapin et al.",
    "source": "arXiv",
@@ -501,17 +513,6 @@
     "Astrodynamics"
    ],
    "at": "2026-12-15T08:48+00:00"
-  },
-  {
-   "title": "Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets",
-   "authors": "Yang et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.22023",
-   "citations": 0,
-   "labels": [
-    "OOS"
-   ],
-   "at": "2026-12-15T08:48+00:00"
   }
  ],
  "recommend": [
@@ -543,5 +544,5 @@
    "at": "2026-12-28T22:44+00:00"
   }
  ],
- "updated": "2026-12-29T13:44+00:00"
+ "updated": "2026-12-29T21:21+00:00"
 }
