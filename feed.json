@@ -1,6 +1,39 @@
 {
  "new": [
   {
+   "title": "In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing",
+   "authors": "Chapin et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45080",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-29T13:44+00:00"
+  },
+  {
+   "title": "Comparative Performance Analysis of Classical and AI-Based Launch Adapter Ring Detection for Robotic On-Orbit Servicing",
+   "authors": "Kaveendya et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45295",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-29T13:44+00:00"
+  },
+  {
+   "title": "A moment box for the planar three-body problem",
+   "authors": "Tsygvintsev",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45249",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-29T13:44+00:00"
+  },
+  {
    "title": "Robustness of cislunar transfers using sequences of lobe dynamics",
    "authors": "Oi et al.",
    "source": "arXiv",
@@ -479,37 +512,6 @@
     "OOS"
    ],
    "at": "2026-12-15T08:48+00:00"
-  },
-  {
-   "title": "Enhanced tether-length swing control for angular stabilization of a tether system in an elliptical orbit",
-   "authors": "Ledkov",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2026.12.038",
-   "citations": 0,
-   "labels": [
-    "My research"
-   ],
-   "at": "2026-12-15T08:48+00:00"
-  },
-  {
-   "title": "Predicting Mangrove Degradation with Multi-Sensor Satellite Data and Decision Tree Classifiers: A Data-Driven Approach to Mangrove Conservation for the region of Senegal, West Africa",
-   "authors": "Thangaraj et al.",
-   "source": "Advances in Space Research",
-   "url": "https://doi.org/10.1016/j.asr.2026.12.038",
-   "citations": 0,
-   "labels": [
-    "My research"
-   ],
-   "at": "2026-12-15T08:48+00:00"
-  },
-  {
-   "title": "General AMD-stability criterion for multi-planet systems",
-   "authors": "Bodart et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.22319",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-15T08:48+00:00"
   }
  ],
  "recommend": [
@@ -541,5 +543,5 @@
    "at": "2026-12-28T22:44+00:00"
   }
  ],
- "updated": "2026-12-29T04:44+00:00"
+ "updated": "2026-12-29T13:44+00:00"
 }
