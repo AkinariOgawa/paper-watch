@@ -517,32 +517,32 @@
  ],
  "recommend": [
   {
-   "title": "Flight Demonstration of Autonomous Noncooperative Rendezvous in Low Earth Orbit",
-   "authors": "Gaias et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g003239",
-   "citations": 81,
-   "labels": [],
-   "at": "2026-12-28T22:44+00:00"
-  },
-  {
-   "title": "A sensitivity study of the effectiveness of active debris removal in LEO",
-   "authors": "Liou et al.",
-   "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2008.07.009",
-   "citations": 160,
-   "labels": [],
-   "at": "2026-12-28T22:44+00:00"
-  },
-  {
-   "title": "Artificial equilibrium points for a generalized sail in the circular restricted three-body problem",
-   "authors": "Aliasi et al.",
+   "title": "Boundary-value problem formulations for computing invariant manifolds and connecting orbits in the circular restricted three body problem",
+   "authors": "Calleja et al.",
    "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-011-9366-y",
-   "citations": 41,
+   "url": "https://doi.org/10.1007/s10569-012-9434-y",
+   "citations": 39,
    "labels": [],
-   "at": "2026-12-28T22:44+00:00"
+   "at": "2026-12-30T02:00+00:00"
+  },
+  {
+   "title": "Optimization of Minimum-Time Low-Thrust Transfers Using Convex Programming",
+   "authors": "Wang et al.",
+   "source": "Journal of Spacecraft and Rockets",
+   "url": "https://doi.org/10.2514/1.a33995",
+   "citations": 82,
+   "labels": [],
+   "at": "2026-12-30T02:00+00:00"
+  },
+  {
+   "title": "Design and guidance of a multi-active debris removal mission",
+   "authors": "Wijayatunga et al.",
+   "source": "Astrodynamics",
+   "url": "https://doi.org/10.1007/s42064-023-0159-3",
+   "citations": 63,
+   "labels": [],
+   "at": "2026-12-30T02:00+00:00"
   }
  ],
- "updated": "2026-12-29T21:21+00:00"
+ "updated": "2026-12-30T02:00+00:00"
 }
