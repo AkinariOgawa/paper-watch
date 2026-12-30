@@ -517,32 +517,32 @@
  ],
  "recommend": [
   {
-   "title": "Boundary-value problem formulations for computing invariant manifolds and connecting orbits in the circular restricted three body problem",
-   "authors": "Calleja et al.",
+   "title": "Evolution of the $$\\mathcal {L}_1$$ L 1 halo family in the radial solar sail circular restricted three-body problem",
+   "authors": "Verrier et al.",
    "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-012-9434-y",
-   "citations": 39,
+   "url": "https://doi.org/10.1007/s10569-014-9575-2",
+   "citations": 36,
    "labels": [],
-   "at": "2026-12-30T02:00+00:00"
+   "at": "2026-12-30T23:48+00:00"
   },
   {
-   "title": "Optimization of Minimum-Time Low-Thrust Transfers Using Convex Programming",
-   "authors": "Wang et al.",
-   "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/1.a33995",
-   "citations": 82,
+   "title": "Convex Approach to Covariance Control with Application to Stochastic Low-Thrust Trajectory Optimization",
+   "authors": "Benedikter et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g006806",
+   "citations": 59,
    "labels": [],
-   "at": "2026-12-30T02:00+00:00"
+   "at": "2026-12-30T23:48+00:00"
   },
   {
-   "title": "Design and guidance of a multi-active debris removal mission",
-   "authors": "Wijayatunga et al.",
-   "source": "Astrodynamics",
-   "url": "https://doi.org/10.1007/s42064-023-0159-3",
-   "citations": 63,
+   "title": "Active space debris removal—A preliminary mission analysis and design",
+   "authors": "Castronuovo",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2011.04.017",
+   "citations": 135,
    "labels": [],
-   "at": "2026-12-30T02:00+00:00"
+   "at": "2026-12-30T23:48+00:00"
   }
  ],
- "updated": "2026-12-30T09:35+00:00"
+ "updated": "2026-12-30T23:48+00:00"
 }
