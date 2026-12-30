@@ -1,6 +1,26 @@
 {
  "new": [
   {
+   "title": "Weak instability of the new-7 periodic orbit in the equal-mass planar three-body problem",
+   "authors": "Gim",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.46797",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2026-12-30T09:35+00:00"
+  },
+  {
+   "title": "Density of positive metric entropy in convex billiards",
+   "authors": "Asagiri et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45986",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-30T09:35+00:00"
+  },
+  {
    "title": "Satellite Low-Thrust Maneuver Reconstruction using SINDy-Inspired Sparse Identification Methods",
    "authors": "Zhou et al.",
    "source": "Aerospace Science and Technology",
@@ -493,26 +513,6 @@
     "Astrodynamics"
    ],
    "at": "2026-12-16T04:26+00:00"
-  },
-  {
-   "title": "Regularization of global surfaces of section for Reeb flows: criteria, obstructions and applications",
-   "authors": "Liu et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.23723",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-16T04:26+00:00"
-  },
-  {
-   "title": "Pretrained Approximators for Low-Thrust Trajectory Cost and Reachability",
-   "authors": "Zhang et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g010216",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-15T08:48+00:00"
   }
  ],
  "recommend": [
@@ -544,5 +544,5 @@
    "at": "2026-12-30T02:00+00:00"
   }
  ],
- "updated": "2026-12-30T02:00+00:00"
+ "updated": "2026-12-30T09:35+00:00"
 }
