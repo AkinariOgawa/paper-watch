@@ -1,6 +1,26 @@
 {
  "new": [
   {
+   "title": "PICSP3D: a parallel three-dimensional electrostatic particle-in-cell code for plasma-object interaction",
+   "authors": "Adhikari et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.48299",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2026-12-31T06:52+00:00"
+  },
+  {
+   "title": "Stochastic stability of singular physical measures for unimodal maps",
+   "authors": "Ji",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.48486",
+   "citations": 0,
+   "labels": [],
+   "at": "2026-12-31T06:52+00:00"
+  },
+  {
    "title": "Weak instability of the new-7 periodic orbit in the equal-mass planar three-body problem",
    "authors": "Gim",
    "source": "arXiv",
@@ -493,26 +513,6 @@
     "Astrodynamics"
    ],
    "at": "2026-12-16T04:26+00:00"
-  },
-  {
-   "title": "Family-archive differential evolution for two-impulse Earth-Moon transfers in the bicircular four-body",
-   "authors": "Caritá et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.24227",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-16T04:26+00:00"
-  },
-  {
-   "title": "Adaptive On-board Tracking Window Scheduling for Autonomous Navigation in Cislunar Satellite Formations",
-   "authors": "Turan et al.",
-   "source": "Advances in Space Research",
-   "url": "https://doi.org/10.1016/j.asr.2026.12.035",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-16T04:26+00:00"
   }
  ],
  "recommend": [
@@ -544,5 +544,5 @@
    "at": "2026-12-30T23:48+00:00"
   }
  ],
- "updated": "2026-12-30T23:48+00:00"
+ "updated": "2026-12-31T06:52+00:00"
 }
