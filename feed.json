@@ -1,6 +1,28 @@
 {
  "new": [
   {
+   "title": "Normal-Internal Resonance Gaps in a Periodically Forced Three-Body Problem",
+   "authors": "Park et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.49329",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2027-01-01T02:54+00:00"
+  },
+  {
+   "title": "Translunar Mean-Motion Resonance Zones, Heteroclinic Transport, and Circumterrestrial Interlopers",
+   "authors": "Rawat et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.49500",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2027-01-01T02:54+00:00"
+  },
+  {
    "title": "PICSP3D: a parallel three-dimensional electrostatic particle-in-cell code for plasma-object interaction",
    "authors": "Adhikari et al.",
    "source": "arXiv",
@@ -491,58 +513,36 @@
     "Astrodynamics"
    ],
    "at": "2026-12-17T03:21+00:00"
-  },
-  {
-   "title": "Faster and larger vertical drift trajectories in the SR3BP using 2-round transition maps",
-   "authors": "Delshams et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.26334",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-17T03:21+00:00"
-  },
-  {
-   "title": "Linear Stability of Lagrangian Solutions in the Planar Weak Force Three-Body Problem via Index Theory",
-   "authors": "Hu et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.24429",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-16T04:26+00:00"
   }
  ],
  "recommend": [
   {
-   "title": "Evolution of the $$\\mathcal {L}_1$$ L 1 halo family in the radial solar sail circular restricted three-body problem",
-   "authors": "Verrier et al.",
-   "source": "Celestial Mechanics and Dynamical Astronomy",
-   "url": "https://doi.org/10.1007/s10569-014-9575-2",
-   "citations": 36,
-   "labels": [],
-   "at": "2026-12-30T23:48+00:00"
-  },
-  {
-   "title": "Convex Approach to Covariance Control with Application to Stochastic Low-Thrust Trajectory Optimization",
-   "authors": "Benedikter et al.",
-   "source": "Journal of Guidance, Control, and Dynamics",
-   "url": "https://doi.org/10.2514/1.g006806",
-   "citations": 59,
-   "labels": [],
-   "at": "2026-12-30T23:48+00:00"
-  },
-  {
-   "title": "Active space debris removal—A preliminary mission analysis and design",
-   "authors": "Castronuovo",
+   "title": "A combined impedance-PD approach for controlling a dual-arm space manipulator in the capture of a non-cooperative target",
+   "authors": "Stolfi et al.",
    "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2011.04.017",
-   "citations": 135,
+   "url": "https://doi.org/10.1016/j.actaastro.2017.07.014",
+   "citations": 70,
    "labels": [],
-   "at": "2026-12-30T23:48+00:00"
+   "at": "2027-01-01T02:54+00:00"
+  },
+  {
+   "title": "Multibody dynamics driving GNC and system design in tethered nets for active debris removal",
+   "authors": "Benvenuto et al.",
+   "source": "Advances in Space Research",
+   "url": "https://doi.org/10.1016/j.asr.2016.04.015",
+   "citations": 81,
+   "labels": [],
+   "at": "2027-01-01T02:54+00:00"
+  },
+  {
+   "title": "Geometric Analysis of Free-Return Trajectories Following a Gravity-Assisted Flyby",
+   "authors": "Russell et al.",
+   "source": "Journal of Spacecraft and Rockets",
+   "url": "https://doi.org/10.2514/1.5571",
+   "citations": 33,
+   "labels": [],
+   "at": "2027-01-01T02:54+00:00"
   }
  ],
- "updated": "2026-12-31T06:52+00:00"
+ "updated": "2027-01-01T02:54+00:00"
 }
