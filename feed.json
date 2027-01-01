@@ -1,6 +1,17 @@
 {
  "new": [
   {
+   "title": "Local Integrability Reduction of Real Earth–Moon Libration Points via Hamiltonian Analysis",
+   "authors": "Qiao et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/1.g010066",
+   "citations": 0,
+   "labels": [
+    "Astrodynamics"
+   ],
+   "at": "2027-01-01T20:05+00:00"
+  },
+  {
    "title": "Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking",
    "authors": "Wozniak et al.",
    "source": "arXiv",
@@ -504,15 +515,6 @@
     "My research"
    ],
    "at": "2026-12-17T10:11+00:00"
-  },
-  {
-   "title": "Higher-order effects in the dynamics of hierarchical triple systems. IV. Quadrupole-post-Newtonian Cross Terms",
-   "authors": "Will",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.26925",
-   "citations": 0,
-   "labels": [],
-   "at": "2026-12-17T10:11+00:00"
   }
  ],
  "recommend": [
@@ -544,5 +546,5 @@
    "at": "2027-01-01T02:54+00:00"
   }
  ],
- "updated": "2027-01-01T11:27+00:00"
+ "updated": "2027-01-01T20:05+00:00"
 }
