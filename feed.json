@@ -1,6 +1,28 @@
 {
  "new": [
   {
+   "title": "Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking",
+   "authors": "Wozniak et al.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.51120",
+   "citations": 0,
+   "labels": [
+    "OOS"
+   ],
+   "at": "2027-01-01T11:27+00:00"
+  },
+  {
+   "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+   "authors": "Gu",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.50536",
+   "citations": 0,
+   "labels": [
+    "My research"
+   ],
+   "at": "2027-01-01T11:27+00:00"
+  },
+  {
    "title": "Normal-Internal Resonance Gaps in a Periodically Forced Three-Body Problem",
    "authors": "Park et al.",
    "source": "arXiv",
@@ -491,28 +513,6 @@
    "citations": 0,
    "labels": [],
    "at": "2026-12-17T10:11+00:00"
-  },
-  {
-   "title": "Robust Leveling Control for a Mobile Free-Floating Testbed",
-   "authors": "Middelberg et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.26312",
-   "citations": 0,
-   "labels": [
-    "OOS"
-   ],
-   "at": "2026-12-17T03:21+00:00"
-  },
-  {
-   "title": "Automated Space Mission Design via Agentic Loops",
-   "authors": "Takubo et al.",
-   "source": "arXiv",
-   "url": "https://arxiv.org/abs/2612.25639",
-   "citations": 0,
-   "labels": [
-    "Astrodynamics"
-   ],
-   "at": "2026-12-17T03:21+00:00"
   }
  ],
  "recommend": [
@@ -544,5 +544,5 @@
    "at": "2027-01-01T02:54+00:00"
   }
  ],
- "updated": "2027-01-01T02:54+00:00"
+ "updated": "2027-01-01T11:27+00:00"
 }
