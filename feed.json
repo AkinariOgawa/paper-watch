@@ -519,32 +519,32 @@
  ],
  "recommend": [
   {
-   "title": "A combined impedance-PD approach for controlling a dual-arm space manipulator in the capture of a non-cooperative target",
-   "authors": "Stolfi et al.",
+   "title": "Guidance and Relative Navigation for Autonomous Rendezvous in a Circular Orbit",
+   "authors": "Hablani et al.",
+   "source": "Journal of Guidance, Control, and Dynamics",
+   "url": "https://doi.org/10.2514/2.4916",
+   "citations": 121,
+   "labels": [],
+   "at": "2027-01-02T01:19+00:00"
+  },
+  {
+   "title": "Dynamics of large space debris removal using tethered space tug",
+   "authors": "Aslanov et al.",
    "source": "Acta Astronautica",
-   "url": "https://doi.org/10.1016/j.actaastro.2017.07.014",
-   "citations": 70,
+   "url": "https://doi.org/10.1016/j.actaastro.2013.05.020",
+   "citations": 116,
    "labels": [],
-   "at": "2027-01-01T02:54+00:00"
+   "at": "2027-01-02T01:19+00:00"
   },
   {
-   "title": "Multibody dynamics driving GNC and system design in tethered nets for active debris removal",
-   "authors": "Benvenuto et al.",
-   "source": "Advances in Space Research",
-   "url": "https://doi.org/10.1016/j.asr.2016.04.015",
-   "citations": 81,
+   "title": "Space debris removal system using a small satellite",
+   "authors": "Nishida et al.",
+   "source": "Acta Astronautica",
+   "url": "https://doi.org/10.1016/j.actaastro.2009.01.041",
+   "citations": 183,
    "labels": [],
-   "at": "2027-01-01T02:54+00:00"
-  },
-  {
-   "title": "Geometric Analysis of Free-Return Trajectories Following a Gravity-Assisted Flyby",
-   "authors": "Russell et al.",
-   "source": "Journal of Spacecraft and Rockets",
-   "url": "https://doi.org/10.2514/1.5571",
-   "citations": 33,
-   "labels": [],
-   "at": "2027-01-01T02:54+00:00"
+   "at": "2027-01-02T01:19+00:00"
   }
  ],
- "updated": "2027-01-01T20:05+00:00"
+ "updated": "2027-01-02T01:19+00:00"
 }
